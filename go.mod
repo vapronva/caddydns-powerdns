@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/caddyserver/caddy/v2 v2.11.9
-	github.com/vapronva/libdns-powerdns v0.0.0-20261130142000-f852a55fc8ab
+	github.com/vapronva/libdns-powerdns v0.0.0-20261130152235-3d5851e680bf
 )
 
 require (
